@@ -16,13 +16,14 @@ My daily journey of learning software development.
 | Day | Topics | Status |
 |---|---|---|
 | Day 01 | JavaScript Fundamentals | Completed |
-| Day 02 | Upcoming topics | Pending |
+| Day 02 | JavaScript Data Types | Completed |
 
 ## Repository Structure
 
 ```text
 javascript-training/
 ├── Day-01/
+├── day-02/
 ├── lesson-01/
 ├── README.md
 └── .gitignore
