@@ -16,14 +16,14 @@ const studentName = "Anil"
 const subjects = [85, 78, 92, 65, 80]
 let sum = 0
 
-for(let i = 0;i < 5;i++){
+for(let i = 0;i < subjects.length;i++){
     sum+=subjects[i]
 }
 
-let totalMarks = sum / 500
-let percentage = totalMarks * 100
+let avg = sum / 500
+let percentage = avg * 100
 let grade = ""
-
+let result = "Pass"
 if(percentage > 90){
     grade = "A"
 }
@@ -35,13 +35,12 @@ else if(percentage >= 40){
 }
 else{
     grade = "Fail"
+    result = grade
 }
-
-let result = percentage > 40 ? "Pass" : "Fail"
 
 //outputs
 console.log(`Student Name: ${studentName}`)
-for(let i = 0;i < 5;i++){
+for(let i = 0;i < subjects.length;i++){
     console.log(`Subject ${i + 1}: ${subjects[i]}`)
 }
 console.log("\n")
