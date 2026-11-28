@@ -1,8 +1,8 @@
-let totalMarks = 450
-let noOfSubjects = 5
-let avgMarks = totalMarks/noOfSubjects
+const totalMarks = 450
+const noOfSubjects = 5
+const avgMarks = totalMarks/noOfSubjects
 
-let percentage = (totalMarks/500)*100
+const percentage = (totalMarks/500)*100
 
 console.log(avgMarks)
 console.log(percentage)
