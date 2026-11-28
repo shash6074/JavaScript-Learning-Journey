@@ -19,8 +19,8 @@ let sum = 0
 for(let i = 0;i < subjects.length;i++){
     sum+=subjects[i]
 }
-
-let avg = sum / 500
+const maxMarks = subjects.length * 100
+let avg = sum / maxMarks
 let percentage = avg * 100
 let grade = ""
 let result = "Pass"
@@ -44,7 +44,7 @@ for(let i = 0;i < subjects.length;i++){
     console.log(`Subject ${i + 1}: ${subjects[i]}`)
 }
 console.log("\n")
-console.log(`Total Marks: ${sum} / 500`)
+console.log(`Total Marks: ${sum} / ${maxMarks}`)
 console.log(`Percentage: ${percentage}`)
 console.log(`Grade: ${grade}`)
 console.log(`Result: ${result}`)
