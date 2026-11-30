@@ -4,10 +4,10 @@ function calculatePercentage(totalMarks, maxMarks){
 }
 
 
-let firstpercentage = calculatePercentage(400, 500)
-let secondpercentage = calculatePercentage(350, 500)
-let thirdpercentage = calculatePercentage(450, 500)
+let firstPercentage = calculatePercentage(400, 500)
+let secondPercentage = calculatePercentage(350, 500)
+let thirdPercentage = calculatePercentage(450, 500)
 
-console.log(firstpercentage)
-console.log(secondpercentage)
-console.log(thirdpercentage)
+console.log(firstPercentage)
+console.log(secondPercentage)
+console.log(thirdPercentage)
