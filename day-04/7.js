@@ -13,12 +13,30 @@ function calculateTotal(subjects){
 const totalMarks = calculateTotal(subjects)
 
 function calculatePercentage (totalMarks, maxMarks){
-    const percentage = totalMarks/maxMarks * 100
-    return percentage
+    const percent = totalMarks/maxMarks * 100
+    return percent
 }
+const percentage = calculatePercentage(totalMarks, maxmarks)
 
-const percent = calculatePercentage(totalMarks, maxmarks)
+function calculateGrade(percentage) {
+    let grade = ""
+    if(percentage>=90){
+        grade = "A"
+    }
+    else if(percentage >= 65 && percentage < 90){
+        grade = "B"
+    }
+    else if(percentage >= 40 && percentage < 65){
+        grade = "C"
+    }
+    else{
+        grade = "F"
+    }
+    return grade
+}
+const grade = calculateGrade(percentage)
 
 console.log(`Student Name: ${studentName}`)
 console.log(`Total Marks: ${totalMarks}`)
-console.log(`percentage: ${percent}%`)
+console.log(`Percentage: ${percentage}%`)
+console.log(`Grade: ${grade}`)
