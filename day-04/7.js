@@ -1,7 +1,7 @@
 const studentName = "Anil";
 const subjects = [85, 78, 92, 65, 80];
 const maxMarksPerSubject = 100;
-const maxmarks = maxMarksPerSubject * subjects.length
+const maxMarks = maxMarksPerSubject * subjects.length
 
 function calculateTotal(subjects){
     let sum = 0
@@ -16,7 +16,7 @@ function calculatePercentage (totalMarks, maxMarks){
     const percent = totalMarks/maxMarks * 100
     return percent
 }
-const percentage = calculatePercentage(totalMarks, maxmarks)
+const percentage = calculatePercentage(totalMarks, maxMarks)
 
 function calculateGrade(percentage) {
     let grade = ""
@@ -36,16 +36,7 @@ function calculateGrade(percentage) {
 }
 const grade = calculateGrade(percentage)
 
-function checkResult(percentage) {
-    let result =""
-    if(percentage < 40){
-        result = "Fail"
-    }
-    else{
-        result = "Pass"
-    }
-    return result;
-}
+const checkResult = (percentage) => percentage > 40? "Pass": "Fail";
 const result = checkResult(percentage)
 
 console.log(`Student Name: ${studentName}`)
