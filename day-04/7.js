@@ -23,10 +23,10 @@ function calculateGrade(percentage) {
     if(percentage>=90){
         grade = "A"
     }
-    else if(percentage >= 65 && percentage < 90){
+    else if(percentage >= 65){
         grade = "B"
     }
-    else if(percentage >= 40 && percentage < 65){
+    else if(percentage >= 40){
         grade = "C"
     }
     else{
@@ -36,7 +36,20 @@ function calculateGrade(percentage) {
 }
 const grade = calculateGrade(percentage)
 
+function checkResult(percentage) {
+    let result =""
+    if(percentage < 40){
+        result = "Fail"
+    }
+    else{
+        result = "Pass"
+    }
+    return result;
+}
+const result = checkResult(percentage)
+
 console.log(`Student Name: ${studentName}`)
 console.log(`Total Marks: ${totalMarks}`)
 console.log(`Percentage: ${percentage}%`)
 console.log(`Grade: ${grade}`)
+console.log(`Result: ${result}`)
