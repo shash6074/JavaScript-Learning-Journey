@@ -17,13 +17,14 @@ My daily journey of learning software development.
 |---|---|---|
 | Day 01 | JavaScript Fundamentals | Completed |
 | Day 02 | JavaScript Data Types | Completed |
-
+| Day 03 | Operators, Conditional, and Loops | Completed |
 ## Repository Structure
 
 ```text
 javascript-training/
 ├── Day-01/
 ├── day-02/
+├── day-03/
 ├── lesson-01/
 ├── README.md
 └── .gitignore
