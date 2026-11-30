@@ -36,7 +36,7 @@ function calculateGrade(percentage) {
 }
 const grade = calculateGrade(percentage)
 
-const checkResult = (percentage) => percentage > 40? "Pass": "Fail";
+const checkResult = (percentage) => percentage >= 40? "Pass": "Fail";
 const result = checkResult(percentage)
 
 console.log(`Student Name: ${studentName}`)
