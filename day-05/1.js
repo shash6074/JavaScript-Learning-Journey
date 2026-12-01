@@ -7,7 +7,7 @@ const students = [
 ];
 
 const passedStudents = students.filter(student => student.marks >=40)
-const onlyNames = students.map(student => student.name)
+const onlyNames = students.filter(student => student.marks >= 40).map(student => student.name)
 const totalMarks = students.reduce((sum, num) => {
     return sum + num.marks
 }, 0)
@@ -21,5 +21,5 @@ console.log(passedStudents)
 console.log(onlyNames)
 console.log(totalMarks)
 console.log(topStudent)
-console.log(passedStudents)
+console.log(passedStudent)
 console.log(oneStudent)
