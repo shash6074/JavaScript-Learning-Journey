@@ -37,8 +37,8 @@ const updatedEmployee = {
 console.log(updatedEmployee)
 
 //7. Use rest to extract employeeName and collect all remaining properties into otherDetails.
-const { employeeName: empName, ...otherDetails} = updatedEmployee
-console.log(updatedEmployee.empName)
+const { name: empName, ...otherDetails} = updatedEmployee
+console.log(empName)
 console.log(otherDetails)
 
 //8. Use optional chaining to access employee.address.city and employee.contact?.phone.
