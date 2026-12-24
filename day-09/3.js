@@ -1,9 +1,8 @@
 //3. A block-scoped variable using let.
-const a = 9
-if (a > 10){
-    let b = 10
-    console.log(b)
+
+if (true){
+    let name = "Rahul"
+    console.log("Innner: ", name)
 }
 
-console.log(a)
-//console.log(b)
+//console.log("Outer: ", name)
