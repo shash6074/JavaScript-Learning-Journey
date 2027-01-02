@@ -1,11 +1,11 @@
 function greetUser(callback) {
-    console.log("Hello")
+    console.log("Hello, Kumar!" )
 
     callback()
 }
 
-function sayGoodBye() {
-    console.log("Good Bye!...")
+function showMessage() {
+    console.log("Have a great day!")
 }
 
-greetUser(sayGoodBye)
+greetUser(showMessage)
